@@ -1,0 +1,1 @@
+I chose to attach an Elastic IP to the EC2 instance to provide direct internet access. This ensures that the instance can download updates and install required packages. A NAT Gateway is typically used for private subnets, so it was not required in this case. Additionally, the default VPC already includes an Internet Gateway, so no extra configuration was needed.
